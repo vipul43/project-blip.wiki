@@ -1,7 +1,5 @@
-## Marketing Pitch
+## Pitch for Users
 
-### Pitch for Users
-
-### Pitch for Donation Centers
+## Pitch for Donation Centers
 
 ## Pitch for Hospitals
