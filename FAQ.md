@@ -25,7 +25,7 @@ Project BLiP platform helps you track the good deed that you performed and gives
 
 ## How can I let my friends know about my donation works?
 After each donation, you can generate one Share NFT, which is uniquely and exclusively designed for you with the help of your entire portfolio, your personal details and your profile picture. This Share NFT can be shared on social media platform, just to boast off your donation work and also let other know about our organisation and the problem we are trying to solve.  
-There are streamlined communication medium too, for letting your friends know about us like our Instagram Handle, Facebook Page, Twitter Handle, LinkedIn page, Mailbox and our website Contact(https://project-blip.herokuapp.com/contact) page.
+There are streamlined communication medium too, for letting your friends know about us like our Instagram Handle, Facebook Page, Twitter Handle, LinkedIn page, Mailbox and our website [Contact](https://project-blip.herokuapp.com/contact) page.
 
 ## Do I need to pay for anything?
 We are a Non-profitable Orgranisation. We expect nothing from you nor our partners. We just connect you to the donation center(our partners) near you and after the donation, keep track of it.
