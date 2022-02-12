@@ -2,7 +2,7 @@
 We are a Non-profitable organization that connects people to their nearest donation centers online. And keep track of the donation made at the donation center for the people till the blood work is utilized. People connected with us can know the status of their donated blood work as it goes through various locations and stages and gets an acknowledgment of their donation in Share Non-Fungible Token(NFT)(what is NFT? Read [here](https://www.theverge.com/22310188/nft-explainer-what-is-blockchain-crypto-art-faq)) and Rewards. Users can generate a unique share NFT after each donation and share it on their social media platforms to publicize their good work.
 
 ## How does tracking donation work?
-You just need to signup on our [User Sign Up](https://project-blip.herokuapp.com/user/signup) page and search for Project BLiP associated donation centers near them on the [Donate Blood](https://project-blip.herokuapp.com/donate-blood) page and make the donation at the center. After the donation, you need to provide basic details at the donation center like name and contact info. Within 24hrs you will receive a donation id on your provided contact info, enter the donation id on the Track Blood pop-up. Voila!! Now you can view the donations on your dashboard and track them.
+You just need to signup on our [User Log In](https://project-blip.herokuapp.com/user/login) page and search for Project BLiP associated donation centers near them on the [Donate Blood](https://project-blip.herokuapp.com/donate-blood) page and make the donation at the center. After the donation, you need to provide basic details at the donation center like name and contact info. Within 24hrs you will receive a donation id on your provided contact info, enter the donation id on the Track Blood pop-up. Voila!! Now you can view the donations on your dashboard and track them.
 
 ## What do I get?
 -  You earn Share NFT(what is NFT? Read [here](https://www.theverge.com/22310188/nft-explainer-what-is-blockchain-crypto-art-faq)) and Rewards as you make donations.
@@ -11,7 +11,7 @@ You just need to signup on our [User Sign Up](https://project-blip.herokuapp.com
 - You can earn rewards points with a donation, these reward points can be redeemed to earn gifts.
 
 ## How do I make a donation?
-Just head onto our [User Sign Up](https://project-blip.herokuapp.com/user/signup) page and enter the details to create an account on our platform. Then head onto [Donate Blood](https://project-blip.herokuapp.com/donate-blood) page and find Project BLiP associated centers nearest to your current location. Make a stop at the center and get the donation work done. Make sure to provide your contact details at the donation center to help us track your donation for you.
+Just head onto our [User Log In](https://project-blip.herokuapp.com/user/login) page and enter the details to create an account on our platform. Then head onto [Donate Blood](https://project-blip.herokuapp.com/donate-blood) page and find Project BLiP associated centers nearest to your current location. Make a stop at the center and get the donation work done. Make sure to provide your contact details at the donation center to help us track your donation for you.
 
 ## How can I track my donation?
 After the blood work, you receive a unique donation id to the contact info provided by you at the donation center. Enter the donation id in the Track Blood pop-up. That's it!! You can now view your donation work in your dashboard and track it from there.
