@@ -1,0 +1,4 @@
+## Introduction
+Tracking is very common in present day. You see tracking everywhere, we track food, travel, gorceries, amazon packages, parcels/cargo, and many more. The list of commodities we track is exhaustive. So why do we track these commodities? Simple, to make our life easier. If you know the location of your food delivery person you track it every second right from the moment you ordered food, you get a sense of satisfaction even though it takes the same time without tracking you will be relieved that he is 5km from you and reaches you in another 10min. Good right! Yeah pretty damn good. Same in the case of travel tracking, when the person who comes to pick you up is about to reach your location you will be relieved. There is also another side for tracking, it helps to navigate both the parties to the right location. Exactly the customer and the seller are navigated to the right place! That is our aim with donor and donation.
+
+## 
